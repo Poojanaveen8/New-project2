@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="2" passed="2">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Default suite" duration-ms="13306" started-at="2020-03-08T17:12:24 EDT" finished-at="2020-03-08T17:12:38 EDT">
+    <groups>
+    </groups>
+    <test name="Default test" duration-ms="13306" started-at="2020-03-08T17:12:24 EDT" finished-at="2020-03-08T17:12:38 EDT">
+      <class name="Day5.ReadData">
+        <test-method status="PASS" signature="Calculator(java.lang.String, java.lang.String)[pri:0, instance:Day5.ReadData@5383967b]" name="Calculator" duration-ms="6913" started-at="2020-03-08T17:12:24 EDT" data-provider="datasource" finished-at="2020-03-08T17:12:31 EDT">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[150]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[68]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Calculator -->
+        <test-method status="PASS" signature="Calculator(java.lang.String, java.lang.String)[pri:0, instance:Day5.ReadData@5383967b]" name="Calculator" duration-ms="6361" started-at="2020-03-08T17:12:31 EDT" data-provider="datasource" finished-at="2020-03-08T17:12:38 EDT">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[155]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[88]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Calculator -->
+      </class> <!-- Day5.ReadData -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
